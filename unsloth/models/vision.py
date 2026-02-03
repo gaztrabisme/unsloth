@@ -98,6 +98,7 @@ VLLM_SUPPORTED_VLM = [
     "gemma3",
     "mistral3",
     "qwen3_vl",
+    "idefics3",  # Granite Docling VLM and Idefics3 models
 ]
 VLLM_NON_LORA_VLM = [
     "mllama",
